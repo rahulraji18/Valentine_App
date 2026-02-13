@@ -1,0 +1,56 @@
+.container {
+  text-align: center;
+  color: white;
+}
+
+.title {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.main-btn {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background-color: white;
+  color: #ff4e88;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.main-btn:hover {
+  transform: scale(1.1);
+}
+
+.card {
+  margin-top: 30px;
+  background: white;
+  color: #ff4e88;
+  padding: 25px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.btn-group {
+  margin-top: 20px;
+}
+
+.yes-btn {
+  padding: 10px 20px;
+  margin-right: 15px;
+  border: none;
+  border-radius: 20px;
+  background-color: #ff4e88;
+  color: white;
+  cursor: pointer;
+}
+
+.no-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: gray;
+  color: white;
+  cursor: pointer;
+}
